@@ -56,4 +56,9 @@ Pour empêcher les attaques de cross-site scripting (XSS), on peut utiliser les 
 
 Les directives `Domain` et `Path` définissent la portée d'un cookie: sur quelles URLs les cookies doivent être envoyés.
 
+Si le domaine n'est pas spécifié, il prendra par défaut le domamine actuel du document (le serveur web qui sert ce document) en excluant les sous-domaines. Si `Domain` est spécifié, alors les sous-domaines sont toujours inclus.
+
+`Path` indique pour quel chemins on doit envoyer l'entête `Cookie`. Les sous-répertoires seront pris en compte pour l'envoi de l'entête.
+
+
 
